@@ -1,2 +1,56 @@
 # COMPUTER-NETWORKS
-Computer Networks are the backbone of modern digital communication, enabling devices to connect and share information efficiently. They facilitate the exchange of data between computers, servers, smartphones, and other network-enabled devices. Networks can be classified into different types, such as LAN (Local Area Network), MAN (Metropolitan Area Network), and WAN (Wide Area Network). The Internet is the largest example of a computer network, connecting millions of devices worldwide. Computer networks support essential services like email, web browsing, cloud computing, and online collaboration. They improve resource sharing by allowing users to access shared files, printers, and applications. Networking technologies use protocols such as TCP/IP to ensure reliable communication. Security measures like firewalls and encryption help protect data from unauthorized access. Wireless networking has increased mobility and accessibility through technologies like Wi-Fi and Bluetooth. Businesses rely on computer networks to enhance productivity and communication. With advancements in networking, technologies such as IoT, 5G, and cloud services continue to transform the way people and devices interact globally.
+# Computer Networks
+
+## Overview
+This repository contains study materials, experiments, notes, and practical demonstrations related to **Computer Networks**. It covers the fundamental concepts of networking, communication protocols, network devices, and troubleshooting techniques used in modern computer systems.
+
+## Objectives
+- Understand the basics of computer networking.
+- Learn different types of networks and network topologies.
+- Explore networking devices and their functions.
+- Study communication protocols and data transmission.
+- Perform network configuration and troubleshooting tasks.
+
+## Topics Covered
+- Introduction to Computer Networks
+- Network Types (LAN, MAN, WAN)
+- Network Topologies
+- OSI Reference Model
+- TCP/IP Protocol Suite
+- IP Addressing and Subnetting
+- Network Devices (Router, Switch, Hub, Modem, NIC)
+- DNS and DHCP
+- Routing and Switching Concepts
+- Network Security Fundamentals
+
+## Practical Experiments
+- Viewing IP Configuration using `ipconfig`
+- Detailed Network Information using `ipconfig /all`
+- Connectivity Testing using `ping`
+- DNS Resolution using `nslookup`
+- Route Tracing using `tracert`
+- MAC Address Identification using `getmac`
+
+## Applications of Computer Networks
+- Internet Communication
+- Cloud Computing
+- File and Resource Sharing
+- Online Learning
+- Video Conferencing
+- E-Commerce and Banking
+- Internet of Things (IoT)
+
+## Tools Used
+- Windows Command Prompt
+- Network Diagnostic Utilities
+- Networking Simulation Software
+
+## Learning Outcomes
+By completing these experiments and studying the provided materials, learners will gain practical knowledge of network configuration, troubleshooting, connectivity testing, and the fundamental principles of computer networking.
+
+## Conclusion
+Computer Networks play a vital role in modern communication by enabling devices to share information and resources efficiently. Understanding networking concepts is essential for students, IT professionals, and anyone interested in computer technologies.
+
+---
+**Author:** Abhi Ram  
+**Subject:** Computer Networks Laboratory
